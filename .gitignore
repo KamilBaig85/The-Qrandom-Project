@@ -1,0 +1,21 @@
+# Compiled Linux kernel modules
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+.*.cmd
+
+# Build output
+build/
+qemu-build/
+
+# Editor and OS files
+*~
+*.swp
+.DS_Store
+
+# Logs
+*.log
