@@ -97,4 +97,4 @@ head -c 64 /dev/qrandom | xxd
 
 The QEMU device uses QEMU's cryptographic random-byte API as its data source.
 
-This project is an educational prototype, not a security-audited replacement for `/dev/urandom`.
+This project is an educational prototype I made to test, not a security-audited replacement for `/dev/urandom`.
